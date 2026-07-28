@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# AWS
+.aws/
+
+# SSH keys
+*.pem
+id_rsa
+id_rsa.pub
+
+# Jenkins secrets
+secrets/
+credentials.xml
